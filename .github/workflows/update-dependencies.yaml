@@ -3,8 +3,8 @@ name: Update Dependencies
 on:
   workflow_dispatch:
   schedule:
-    # Daily at 00:00 UTC (09:00 JST)
-    - cron: '0 0 * * *'
+    # Daily at 02:00 UTC (11:00 JST)
+    - cron: '0 2 * * *'
 
 concurrency:
   group: update-dependencies
