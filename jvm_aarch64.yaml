@@ -1,8 +1,8 @@
-image: ghcr.io/categolj/blog-frontend-htmx@sha256:1efe78a0cbb7cf4ab34a180e836ed7f991b369eed964763daab3088b25c50a19
-git_revision: 0b0f953eea5766075922cae0341b833bc7a311b2
+image: ghcr.io/categolj/blog-frontend-htmx@sha256:90d95b67b0d14232c94ba91414471d5983ce78c0e2ef4e7e48e6a503bbf140da
+git_revision: 7874a7d14c307a5a19ea46d0f7a228151f58b4a6
 deployment:
   image:
     repository: ghcr.io/categolj/blog-frontend-htmx
-    digest: sha256:1efe78a0cbb7cf4ab34a180e836ed7f991b369eed964763daab3088b25c50a19
+    digest: sha256:90d95b67b0d14232c94ba91414471d5983ce78c0e2ef4e7e48e6a503bbf140da
   podLabels:
-    github.com/revision: 0b0f953eea5766075922cae0341b833bc7a311b2
+    github.com/revision: 7874a7d14c307a5a19ea46d0f7a228151f58b4a6
